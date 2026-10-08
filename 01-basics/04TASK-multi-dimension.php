@@ -11,15 +11,27 @@
     
 	<?php 
 		//========== 1. Make a multidimensional array
+        $autos = array (
+            array("Volvo"),
+            array("BMW"),
+            array("Fiat"),
+            array("Land Rover")
+          );
 
+          echo $autos;
+        
 
 
         //========== 2. Visualise some data from index 1 of the array you just created (don't just print)
-
+          $autos[1];
+          echo "<pre>";
+          print_r($autos[1]);
+          echo "</pre>";
 
 
         //========== 3. Add more data to the existing array
-
+        $autos[] = array('Tesla');
+        print_r($autos);
 
 
 		// Time: 5-15 minutes
