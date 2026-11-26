@@ -12,6 +12,9 @@
 	<?php 
         //========== While loops
         
+        while ($a <= 10) {
+            # code...
+        }
 
         
 	?>

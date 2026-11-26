@@ -12,7 +12,13 @@
 	<?php 
         //========== Loop through indexed array with foreach
         
+        $kleuren = ["blue", "red", "yellow", "green"];
 
+     
+        foreach ($kleuren as $key => $value) {
+            
+            echo "$value <br>";
+        }
 
 
         //========== Loop through keyed array with foreach

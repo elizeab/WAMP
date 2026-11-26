@@ -11,7 +11,14 @@
     
 	<?php 
 		//========== For loops
-        
+        for ($i=0; $i < ; $i++) { 
+            # code...
+
+            echo ' Dit is' . $i + 1 . "keer";
+            if ($i == 0) {
+                # code...
+            }
+        }
 
 
 
