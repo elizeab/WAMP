@@ -11,16 +11,20 @@
     
 	<?php 
 		//========== functions
-		
+		function lachenmetleerligen(){
+
+		}
 
 
 		//========== return values
-		
+		lachenmetleerlingen();
 
 		
 		//========== calling functions
-		
-
+		function lachenmetleerlingen2(){
+			return;
+			return 'er is een aaron met 2 aas';
+		}
 
 		//========== functions with (fallback) parameters
 		

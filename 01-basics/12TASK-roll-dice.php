@@ -15,7 +15,22 @@
 		// Figure out how to implement X and Y.
 		// Return a string which mentions all rolled dice and gives a total. 
 	    // ===========================================================
-		
+		function rollDice ($x, $y){
+			$totaal = 0;
+			$resultaat = "";
+
+			for ($i=1; $i <= $y; $i++){
+				$worp = rand(1, $x);
+				$resultaat .= "Worp" . $i . ":" . $worp . "<br>";
+				$totaal += $worp;
+			}
+
+			$resultaat .= "Totaal: " .$totaal;
+
+			return $resultaat;
+
+		} 
+		echo rollDice(6,3);
 		
 
 		// Time: 5-12 minutes

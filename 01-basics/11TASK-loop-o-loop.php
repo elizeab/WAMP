@@ -17,7 +17,42 @@
 		// In elke ronde gebruik je een foreach loop om te echoën welke bezoekers in de attractie zitten:
 		// Voeg een beetje leuke wiskunde toe: geef elke persoon een willekeurig "fun level" tussen 1-6 (Elke waarde heeft een andere betekenis) en echo dit naast hun naam. Bvb: "Alice is screaming!", "Bob is holding on tight!"
 		// ===========================================================
-		
+		$thefurry = ["jens", "len", "arne", "dylan"];
+
+		for ($i=0; $i < 3 ; $i++) {
+			echo 'Rit ' .  $i . ' van The Furry vetrekt!';
+
+			foreach ($thefurry as $key => $value) {
+					$funLevel = rand(1,6);
+					
+
+			if ($funLevel == 1){
+				$betekenis = "so cool!!!";
+			}
+			elseif($funLevel == 2){
+				$betekenis == "Aaaah!!";
+			
+			}
+			elseif($funLevel == 3){
+				$betekenis == "Soo fun!!";
+			
+			}
+			elseif($funLevel == 4){
+				$betekenis == "another time!!";
+			
+			}
+			elseif($funLevel == 5){
+				$betekenis == "WOOOOHOOO!!";
+			
+			}
+			else {
+				$betekenis == "AYYAYAYAY WHOOOOOOHOOOOOOOOOOOOOOOEEEEE!!!!!!!!!!!!!";
+			}
+			echo $value . "heeft fun level " . $funLevel;
+			echo "(" . $betekenis. ") <br>";			
+		} 
+
+		}
 
 
 

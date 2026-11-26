@@ -18,6 +18,7 @@
         foreach ($kleuren as $key => $value) {
             
             echo "$value <br>";
+            echo "<p style= 'color: $colour'>$colour</p>"
         }
 
 
